@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aanya Verma · LinkedIn Personal Branding &amp; Growth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171717;--mute:#5e5f5c;--bg:#f8f7f3;--sand:#eeece5;--line:#e3e2df;--or:#f36b3f;--rust:#b83b14;--lav:#dcd6f5;--gray:#c7c7c3;--sg:'Space Grotesk',system-ui,sans-serif;--dm:'DM Sans',system-ui,sans-serif;--pf:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:400 16px/26px var(--dm);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px}
+.eyebrow{font:600 12px/16px var(--dm);letter-spacing:1.2px;text-transform:uppercase;color:var(--mute)}
+.eyebrow.r{color:var(--rust)}
+h1,h2,h3{font-family:var(--sg);font-weight:700;color:var(--ink)}
+h2{font-size:clamp(32px,4.4vw,48px);line-height:1.125;letter-spacing:-1px}
+h2.m{font-size:clamp(28px,3.4vw,36px);line-height:42px;letter-spacing:-.5px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;border-radius:999px;font:600 15px/20px var(--dm);cursor:pointer;border:1px solid transparent;transition:transform .15s,opacity .15s}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.ghost{background:#fff;border-color:var(--ink);color:var(--ink);padding:17px 33px}
+.btn.or{background:var(--or);color:var(--ink)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:4px;font:600 24px/30px var(--sg);letter-spacing:-.6px}
+.dot{width:8px;height:8px;border-radius:99px;background:var(--or);display:inline-block;flex:none}
+.brand .dot{margin-top:-8px}
+nav{display:flex;gap:32px;font:600 15px/20px var(--dm);color:var(--mute)}
+nav a:first-child{color:var(--ink)}
+nav a:hover{color:var(--ink)}
+.hcta{background:var(--or);padding:8px 24px;border-radius:99px;font:600 15px/20px var(--dm);white-space:nowrap}
+/* hero */
+.hero{padding:148px 0;min-height:901px;display:flex;align-items:center}
+.hero .grid{width:100%;align-items:center}
+.hl{grid-column:1/span 7;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+h1{font-size:clamp(40px,5vw,64px);line-height:1.0625;letter-spacing:-1.5px}
+.u{position:relative;display:inline-block;font:italic 500 1em/1.0625 var(--pf);color:var(--rust);letter-spacing:-.5px;padding-bottom:8px}
+.u::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:99px;background:var(--or)}
+.hl .l1{font-size:18px;line-height:28px;max-width:713px}
+.hl .l2{color:var(--mute);max-width:713px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px;padding-top:8px;align-items:center}
+.trust{display:flex;gap:8px;align-items:center;padding-top:4px;font:600 12px/16px var(--dm);letter-spacing:.75px;color:var(--mute)}
+.hr{grid-column:8/span 5;display:flex;justify-content:flex-end}
+.pv{position:relative;width:100%;max-width:448px;padding:24px 16px 32px}
+.frame{background:var(--sand);border:1px solid var(--line);border-radius:24px;padding:9px;position:relative}
+.photo{aspect-ratio:3/4;border-radius:16px;background:linear-gradient(160deg,var(--lav),#efd9cf 70%,#f6c9b6);display:grid;place-items:center;font:700 96px var(--sg);color:rgba(23,23,23,.18)}
+.tag{position:absolute;top:24px;right:24px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 17px 7px;font:italic 400 14px/20px var(--pf);box-shadow:0 20px 40px -15px #1717171a}
+.fl{position:absolute;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 20px 40px -15px #1717171a}
+.f1{top:-8px;left:-16px;padding:17px;display:flex;gap:8px;align-items:center;max-width:230px}
+.av{width:40px;height:40px;border-radius:99px;background:var(--lav);display:grid;place-items:center;font:600 15px/20px var(--sg);flex:none}
+.f1 b{display:block;font:600 15px/20px var(--dm)}
+.f1 small{display:block;font:600 12px/16px var(--dm);letter-spacing:.75px;color:var(--mute);white-space:nowrap}
+.f2{right:-16px;top:50%;background:var(--ink);border:0;padding:8px 16px;display:flex;gap:8px;align-items:center;color:#fff}
+.f2 b,.f2 small{display:block;font:600 12px/16px var(--dm);letter-spacing:.75px}
+.f2 small{color:var(--gray)}
+.f2 .i{color:var(--or)}
+.f3{bottom:0;left:-24px;width:290px;padding:17px;display:flex;flex-direction:column;gap:4px}
+.f3 .row{display:flex;gap:24px;align-items:center}
+.f3 .pp{font:600 12px/16px var(--dm);letter-spacing:.75px;text-transform:uppercase;color:var(--rust)}
+.f3 .pill{background:var(--lav);border-radius:99px;padding:4px 8px;font:600 12px/16px var(--dm);letter-spacing:.75px}
+.f3 p{font-size:14px;line-height:20px}
+.f3 .st{border-top:1px solid var(--line);margin-top:4px;padding-top:5px;display:flex;gap:16px;font:600 12px/16px var(--dm);letter-spacing:.75px;color:var(--mute)}
+.f3 .st span{display:flex;gap:4px;align-items:center}
+.f3 .st .i{width:14px;height:14px}
+/* impact */
+.impact{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:97px 0}
+.impact .top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:end;margin-bottom:48px}
+.impact .top>div:first-child{grid-column:1/span 6;display:flex;flex-direction:column;gap:8px}
+.impact .top>p{grid-column:7/span 6;font-size:18px;line-height:28px;color:var(--mute)}
+.metrics{display:flex;gap:32px;border-top:1px solid var(--line);padding-top:33px}
+.metrics>div{flex:1;min-width:0}
+.metrics b{display:block;font:700 clamp(44px,5vw,64px)/1.0625 var(--sg);letter-spacing:-1.5px}
+.metrics b.o{color:var(--rust)}
+.metrics span{display:block;color:var(--mute);margin-top:4px}
+/* about + services */
+.abs{padding:96px 0}
+.abs .grid{gap:48px;align-items:start}
+.about{grid-column:1/span 5;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.about p{color:var(--mute)}
+.lnk{display:inline-flex;gap:8px;align-items:center;border-bottom:2px solid var(--or);padding-bottom:6px;font:600 15px/20px var(--dm);margin-top:10px}
+.svc{grid-column:6/span 7;display:flex;flex-direction:column;gap:16px}
+.rows{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.row2{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;padding:24px 0;border-top:1px solid var(--line)}
+.row2:first-child{border-top:0}
+.row2 h3{grid-column:1/span 5;font:600 18px/24px var(--sg)}
+.row2 p{grid-column:6/span 7;color:var(--mute)}
+/* lead */
+.lead{background:var(--lav);padding:96px 0}
+.lead .grid{gap:48px;align-items:center}
+.lv{grid-column:1/span 5;display:flex;flex-direction:column;gap:24px}
+.lv .eyebrow{color:var(--ink)}
+.lv .a{font-size:18px;line-height:28px}
+.lv ul{list-style:none;border-top:1px solid var(--gray);padding-top:17px;display:flex;flex-direction:column;gap:8px}
+.lv li{display:flex;gap:8px;align-items:center}
+.lv li .i{color:var(--rust)}
+form{grid-column:6/span 7;background:#fff;border:1px solid var(--line);border-radius:24px;padding:49px;box-shadow:0 20px 40px -15px #1717171a;display:flex;flex-direction:column;gap:24px}
+.two{display:flex;gap:24px}
+.fld{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+label{font:600 15px/20px var(--dm)}
+input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:19px 17px 20px;font:400 16px/21px var(--dm);color:var(--ink)}
+input::placeholder{color:var(--mute)}
+form .btn{width:100%;margin-top:4px}
+form .btn:disabled{opacity:.6;cursor:wait}
+.note{text-align:center;font-size:14px;line-height:20px;color:var(--mute)}
+.msg{display:none;border-radius:12px;padding:14px 16px;font:600 15px/22px var(--dm)}
+.msg.ok{display:block;background:#e6f4ea;color:#1e5a2e}
+.msg.err{display:block;background:#fde8e4;color:#8a2a12}
+/* offer */
+.offer{background:var(--ink);padding:96px 0;color:#fff}
+.offer .grid{gap:48px;align-items:center}
+.ol{grid-column:1/span 6;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.ol h2{color:#fff}
+.badge{background:var(--or);color:var(--ink);border-radius:99px;padding:4px 16px;font:600 12px/16px var(--dm);letter-spacing:.6px;text-transform:uppercase}
+.sub{font:600 24px/30px var(--sg);letter-spacing:-.25px;color:var(--or);margin-top:8px}
+.ol .d{color:var(--gray);font-size:18px;line-height:28px;max-width:560px}
+.price{width:100%;border-top:1px solid #777;border-bottom:1px solid #777;padding:17px 0;display:flex;flex-direction:column;gap:16px}
+.price b{font:700 clamp(44px,5vw,64px)/1.0625 var(--sg);letter-spacing:-1.5px;color:var(--or)}
+.price span{color:var(--gray)}
+.chk{list-style:none;display:flex;flex-direction:column;gap:16px}
+.chk li{display:flex;gap:8px}
+.chk .i{color:var(--or);margin-top:4px}
+.or2{grid-column:7/span 6;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:33px;display:flex;flex-direction:column;gap:24px}
+.rh{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:17px}
+.rh small{display:block;font:600 12px/16px var(--dm);letter-spacing:.6px;text-transform:uppercase;color:var(--rust)}
+.rh h3{font:600 18px/24px var(--sg);margin-top:4px}
+.score{background:var(--sand);border-radius:16px;padding:8px 16px;text-align:right;flex:none}
+.score small{color:var(--mute);letter-spacing:.75px;text-transform:none}
+.score b{font:600 24px/30px var(--sg);letter-spacing:-.25px}
+.score i{font:500 14px/20px var(--sg);color:var(--mute);font-style:normal}
+.bars{display:flex;flex-direction:column;gap:16px}
+.bars .t{display:flex;justify-content:space-between;align-items:center;gap:8px;font:600 15px/20px var(--dm);margin-bottom:4px}
+.bars .t span{font:600 12px/16px var(--dm);letter-spacing:.75px;color:var(--mute)}
+.bars .t span.r{color:var(--rust)}
+.trk{height:10px;border-radius:99px;background:var(--sand);overflow:hidden}
+.trk i{display:block;height:100%;border-radius:99px;background:var(--or)}
+.trk i.k{background:var(--ink)}
+.wins{background:var(--sand);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px;color:var(--mute)}
+.wins h3{display:flex;gap:8px;align-items:center;font:600 18px/24px var(--sg);color:var(--ink)}
+.wins h3 .i{color:var(--rust)}
+/* testimonials */
+.tm{padding:96px 0}
+.tmh{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:48px}
+.tmh>div{display:flex;flex-direction:column;gap:8px}
+.tmh p{max-width:448px;color:var(--mute)}
+.cards{display:flex;gap:24px}
+.card{flex:1;min-width:0;background:#fff;border:1px solid var(--line);border-radius:24px;padding:33px;display:flex;flex-direction:column;gap:24px;justify-content:space-between}
+.card .pill{align-self:flex-start;background:var(--lav);border-radius:99px;padding:4px 16px;font:600 12px/16px var(--dm);letter-spacing:.75px;margin-bottom:16px}
+.card .pill.s{background:var(--sand)}
+.who{border-top:1px solid var(--line);padding-top:17px;display:flex;gap:16px;align-items:center}
+.who .av{width:48px;height:48px;font-size:16px}
+.who b{display:block;font:600 18px/24px var(--sg)}
+.who span{font-size:14px;line-height:20px;color:var(--mute)}
+/* faq */
+.faq{background:var(--sand);border-top:1px solid var(--line);padding:97px 0 96px}
+.faq .grid{gap:48px;align-items:start}
+.fq{grid-column:1/span 5;display:flex;flex-direction:column;gap:16px}
+.fq p{color:var(--mute)}
+.fl2{grid-column:6/span 7;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fl2 details,.fl2 .q{border-top:1px solid var(--line);padding:24px 0}
+.fl2>:first-child{border-top:0}
+summary,.q{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font:600 18px/24px var(--sg)}
+summary{cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .i{transition:transform .2s}
+details[open] summary .i{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:16px;max-width:667px}
+/* footer */
+footer{background:var(--bg);border-top:1px solid var(--line);padding:33px 0 32px}
+.ft{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;line-height:20px;color:var(--mute)}
+.fb{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.fb b{font:600 18px/24px var(--sg);color:var(--ink)}
+.fb .dot{width:6px;height:6px}
+.fb span{padding-left:8px}
+/* responsive */
+@media(max-width:980px){
+ nav{display:none}
+ .hero{padding:56px 0;min-height:0}
+ .hl,.hr,.about,.svc,.lv,form,.ol,.or2,.fq,.fl2,.impact .top>div:first-child,.impact .top>p{grid-column:1/-1}
+ .hr{justify-content:center;margin-top:24px}
+ .pv{padding:32px 24px}
+ .f1{left:0}.f2{right:0}.f3{left:0}
+ .metrics{flex-wrap:wrap}.metrics>div{flex:1 1 calc(50% - 16px)}
+ .abs,.lead,.offer,.tm{padding:64px 0}
+ .impact{padding:64px 0}
+ .impact .top{gap:16px}
+ .cards,.tmh{flex-direction:column;align-items:stretch}
+ .faq{padding:64px 0}
+ .row2 h3,.row2 p{grid-column:1/-1}
+ .row2{gap:8px}
+ form{padding:28px 22px}
+ .two{flex-direction:column;gap:24px}
+ .hd{height:68px}
+}
+@media(max-width:480px){.hcta{padding:8px 14px;font-size:13px}.brand{font-size:20px}.ctas .btn{width:100%}.f3{width:100%}.rh{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+ <symbol id="up" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+ <symbol id="like" viewBox="0 0 24 24"><path d="M7 11v9H4v-9h3zM7 11l4-8c1.7 0 2.5 1.2 2.2 2.8L12.8 9H19a2 2 0 0 1 2 2.3l-1.2 6.6A2 2 0 0 1 17.8 20H7"/></symbol>
+ <symbol id="msg" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.7 7L3 21l2-5.8A8 8 0 1 1 21 12z"/></symbol>
+</svg>
+
+<header><div class="wrap hd">
+ <a class="brand" href="#top" aria-label="Aanya Verma home"><span>Aanya Verma</span><i class="dot"></i></a>
+ <nav aria-label="Primary"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#testimonials">Testimonials</a><a href="#faqs">FAQs</a></nav>
+ <a class="hcta pay" href="https://payments.cashfree.com/forms/getaudit" target="_blank" rel="noopener">Get My LinkedIn Audit</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+ <div class="hl">
+  <div class="eyebrow">PERSONAL BRANDING × LINKEDIN GROWTH</div>
+  <h1>From LinkedIn Invisible to <span class="u">Industry Unmissable.</span></h1>
+  <p class="l1">You bring the expertise. I'll turn it into a LinkedIn presence that gets noticed, builds trust, and opens doors to bigger opportunities.</p>
+  <p class="l2">From strategy and content scripting to complete LinkedIn management, I help you build a personal brand that works even when you're busy doing what you do best.</p>
+  <div class="ctas">
+   <a class="btn dark" href="#lead">Let's Build Your LinkedIn Brand <svg class="i"><use href="#arr"/></svg></a>
+   <a class="btn ghost pay" href="https://payments.cashfree.com/forms/getaudit" target="_blank" rel="noopener">Book Your ₹1 Audit Session</a>
+  </div>
+  <div class="trust"><i class="dot"></i>Strategy • Content • Personal Brand Growth</div>
+ </div>
+ <div class="hr"><div class="pv">
+  <div class="frame"><div class="photo" role="img" aria-label="Aanya Verma, LinkedIn personal branding strategist">AV</div><div class="tag">Your Voice. Your Brand.</div></div>
+  <div class="fl f1"><div class="av">AV</div><div><b>Aanya Verma</b><small>LinkedIn Brand Strategist</small></div></div>
+  <div class="fl f2"><svg class="i"><use href="#up"/></svg><div><b>+142 Profile Views</b><small>This week</small></div></div>
+  <div class="fl f3"><div class="row"><span class="pp">POST PREVIEW</span><span class="pill">+28% Connections</span></div><p>"Founders don't lose deals on product—they lose them by staying silent where buyers research."</p><div class="st"><span><svg class="i"><use href="#like"/></svg>486</span><span><svg class="i"><use href="#msg"/></svg>64 comments</span></div></div>
+ </div></div>
+</div></section>
+
+<section class="impact"><div class="wrap">
+ <div class="top"><div><div class="eyebrow r">THE IMPACT</div><h2>Numbers That Speak. Results That Matter.</h2></div>
+ <p>Building a strong personal brand isn't about posting every day. It's about showing up with the right message, reaching the right people, and creating meaningful connections.</p></div>
+ <div class="metrics">
+  <div><b>10K+</b><span>Professionals Reached</span></div>
+  <div><b>500+</b><span>Content Pieces Created</span></div>
+  <div><b>50+</b><span>Personal Brands Built</span></div>
+  <div><b class="o">3X</b><span>Growth in Visibility</span></div>
+ </div>
+</div></section>
+
+<section class="abs"><div class="wrap grid">
+ <div class="about" id="about">
+  <div class="eyebrow r">ABOUT THE STRATEGIST</div>
+  <h2 class="m">Your Expertise Deserves More Than a Quiet Profile.</h2>
+  <p>Most founders, CEOs, coaches, and senior professionals do exceptional work offline—yet their LinkedIn reads like an outdated resume. I partner closely with you to translate your real-world authority into clear positioning, sharp storytelling, and steady inbound momentum.</p>
+  <a class="lnk" href="#lead">Start a conversation <svg class="i"><use href="#arr"/></svg></a>
+ </div>
+ <div class="svc" id="services">
+  <div class="eyebrow">HOW WE WORK TOGETHER</div>
+  <div class="rows">
+   <div class="row2"><h3>LinkedIn Profile Optimisation</h3><p>Headline, banner direction, Featured section, and About narrative rebuilt to convert profile visits into warm inquiries.</p></div>
+   <div class="row2"><h3>Personal Branding Strategy</h3><p>A clear point of view, audience positioning, and authority pillars tailored to founders, coaches, and executives.</p></div>
+   <div class="row2"><h3>Content Strategy &amp; Planning</h3><p>Monthly editorial calendars balancing thought leadership, client proof, and personal perspective without burnout.</p></div>
+   <div class="row2"><h3>Post Scripting &amp; Copywriting</h3><p>Voice-matched posts drafted from short voice interviews so every word sounds unmistakably like you.</p></div>
+   <div class="row2"><h3>Content Management &amp; Scheduling</h3><p>End-to-end publishing, formatting, and cadence management so your presence stays active while you lead.</p></div>
+   <div class="row2"><h3>Consistent Growth &amp; Positioning</h3><p>Ongoing performance reviews, hook refinement, and strategic network expansion for compounding visibility.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="lead" id="lead"><div class="wrap grid">
+ <div class="lv">
+  <div class="eyebrow">LET'S TALK ABOUT YOUR GROWTH</div>
+  <h2>Let's Make Your LinkedIn Profile Work Harder.</h2>
+  <div><p class="a">Your next client, career opportunity, or business collaboration could be just one connection away.</p><p style="margin-top:16px">Tell me a little about yourself and where you want to take your LinkedIn presence. Let's figure out how to get you there.</p></div>
+  <ul>
+   <li><svg class="i"><use href="#ok"/></svg>Tailored to Founders, CEOs, Coaches &amp; Leaders</li>
+   <li><svg class="i"><use href="#ok"/></svg>Personalised growth roadmap within 24 hours</li>
+  </ul>
+ </div>
+ <form id="leadForm" novalidate>
+  <div class="two">
+   <div class="fld"><label for="name">Full Name</label><input id="name" name="name" type="text" placeholder="e.g., Priya Nair" autocomplete="name" required></div>
+   <div class="fld"><label for="email">Work Email</label><input id="email" name="email" type="email" placeholder="priya@company.com" autocomplete="email" required></div>
+  </div>
+  <div class="fld"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="e.g., +91 98765 43210" autocomplete="tel" required></div>
+  <div>
+   <button class="btn or" id="submitBtn" type="submit">Let's Talk About Your Growth <svg class="i"><use href="#arr"/></svg></button>
+  </div>
+  <div id="formMsg" class="msg" role="status" aria-live="polite"></div>
+  <p class="note">No complicated pitches. Just a conversation about your goals and how we can make LinkedIn work for you.</p>
+ </form>
+</div></section>
+
+<section class="offer"><div class="wrap grid">
+ <div class="ol">
+  <span class="badge">SPECIAL INTRODUCTORY OFFER</span>
+  <div><h2>Your LinkedIn Deserves an Expert Look.</h2><p class="sub">Get Your LinkedIn Profile Audited for Just ₹1!</p></div>
+  <p class="d">Wondering why your LinkedIn isn't bringing the visibility, engagement, or opportunities you expected? Let's find out. Get a closer look at your LinkedIn presence and discover what's working, what's missing, and what you can improve to build a stronger personal brand.</p>
+  <div class="price"><b>₹1 ONLY</b><span>One small investment. A fresh perspective on your LinkedIn growth.</span></div>
+  <ul class="chk">
+   <li><svg class="i"><use href="#ok"/></svg>An honest review of your LinkedIn profile.</li>
+   <li><svg class="i"><use href="#ok"/></svg>Insights into your personal branding.</li>
+   <li><svg class="i"><use href="#ok"/></svg>Content and positioning improvement suggestions.</li>
+   <li><svg class="i"><use href="#ok"/></svg>Actionable recommendations to improve your visibility.</li>
+  </ul>
+  <a class="btn or pay" href="https://payments.cashfree.com/forms/getaudit" target="_blank" rel="noopener">Get My ₹1 LinkedIn Audit <svg class="i"><use href="#arr"/></svg></a>
+ </div>
+ <div class="or2">
+  <div class="rh"><div><small>LINKEDIN AUDIT DIAGNOSTIC</small><h3>Executive Profile Scorecard</h3></div><div class="score"><small>Overall Score</small><b>62 → 91</b> <i>/100</i></div></div>
+  <div class="bars">
+   <div><div class="t">Headline &amp; Value Hook<span class="r">Needs Positioning</span></div><div class="trk"><i style="width:40%"></i></div></div>
+   <div><div class="t">About Story &amp; Credibility<span>68%</span></div><div class="trk"><i class="k" style="width:66.67%"></i></div></div>
+   <div><div class="t">Content Consistency &amp; Reach<span>45%</span></div><div class="trk"><i style="width:41.67%"></i></div></div>
+  </div>
+  <div class="wins"><h3><svg class="i"><use href="#bulb"/></svg>3 Quick Wins Found in Your Profile</h3>
+   <p>1. Replace job-title-only headline with a clear outcome statement for buyers.</p>
+   <p>2. Pin a case study &amp; booking link in your Featured section.</p>
+   <p>3. Shift from company updates to founder-led point-of-view posts.</p></div>
+ </div>
+</div></section>
+
+<section class="tm" id="testimonials"><div class="wrap">
+ <div class="tmh"><div><div class="eyebrow r">CLIENT STORIES</div><h2>Trusted by Founders, Coaches &amp; Leaders.</h2></div><p>Real voice, real positioning, and a LinkedIn presence that earns attention without sounding scripted.</p></div>
+ <div class="cards">
+  <article class="card"><div><span class="pill">3.4x Profile Reach</span><p>"Before working together, my profile sat quiet for months. Within eight weeks of our new positioning and content cadence, inbound enterprise demos became weekly."</p></div><div class="who"><div class="av">RM</div><div><b>Rohan Mehta</b><span>Founder, FinStack Labs</span></div></div></article>
+  <article class="card"><div><span class="pill s">Consistent Inbound</span><p>"I used to dread staring at a blank LinkedIn composer. Now one 30-minute call turns into a full month of posts that genuinely sound like me."</p></div><div class="who"><div class="av">MK</div><div><b>Meera Kapoor</b><span>Executive Leadership Coach</span></div></div></article>
+  <article class="card"><div><span class="pill">Authority Positioned</span><p>"The ₹1 audit alone spotted three blind spots in my headline and Featured section. Moving to full management made LinkedIn our highest-trust channel."</p></div><div class="who"><div class="av">KS</div><div><b>Kabir Sen</b><span>CEO, CloudPulse</span></div></div></article>
+ </div>
+</div></section>
+
+<section class="faq" id="faqs"><div class="wrap grid">
+ <div class="fq"><div class="eyebrow r">FREQUENTLY ASKED QUESTIONS</div><h2 class="m">Everything You Need to Know Before We Start.</h2><p>Have a specific question about your industry or timeline? Book the ₹1 audit and we can cover it directly.</p></div>
+ <div class="fl2">
+  <details open><summary>What happens in the ₹1 LinkedIn Audit?<svg class="i" style="width:25px;height:25px"><use href="#plus"/></svg></summary><p>You get an honest, structured review of your LinkedIn profile, personal branding gaps, content positioning suggestions, and concrete next steps to improve visibility.</p></details>
+  <div class="q">How much time do I need to commit each week?<svg class="i"><use href="#plus"/></svg></div>
+  <div class="q">Will my posts sound like AI or generic templates?<svg class="i"><use href="#plus"/></svg></div>
+  <div class="q">Who is this best suited for?<svg class="i"><use href="#plus"/></svg></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap ft">
+ <div class="fb"><b>Aanya Verma</b><i class="dot"></i><span>LinkedIn Personal Branding &amp; Growth</span></div>
+ <div>© 2026 Aanya Verma Studio. All rights reserved.</div>
+</div></footer>
+
+<script>
+(function () {
+  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxpP261_KUyMYLY5RMtnLHgiPJ-x7st4SQ-Y60awBkujH2tiF8EiHDaQ7Qf3NFwQXzi/exec";
+  var form = document.getElementById("leadForm");
+  var btn = document.getElementById("submitBtn");
+  var msg = document.getElementById("formMsg");
+
+  function show(type, text) { msg.className = "msg " + type; msg.textContent = text; }
+  function showSuccess() {
+    show("ok", "Thank you! Your details are in. I'll get back to you within 24 hours.");
+    form.reset();
+    btn.disabled = false;
+  }
+  function showError() {
+    show("err", "Something went wrong while sending. Please check your connection and try again.");
+    btn.disabled = false;
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var email = form.email.value.trim();
+    var phone = form.phone.value.trim();
+
+    if (!name || !email || !phone) { show("err", "Please fill in your name, email and phone number."); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { show("err", "Please enter a valid email address."); return; }
+    if (phone.replace(/\D/g, "").length < 7) { show("err", "Please enter a valid phone number."); return; }
+
+    btn.disabled = true;
+    msg.className = "msg";
+
+    var url = SCRIPT_URL + "?" + new URLSearchParams({ name: name, email: email, phone: phone });
+    fetch(url, { method: "GET", mode: "no-cors" })
+      .then(function () { showSuccess(); })
+      .catch(function () { showError(); });
+  });
+})();
+</script>
+</body>
+</html>
